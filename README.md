@@ -4,7 +4,7 @@ Welcome to **BattleGame**! This is a core gameplay test version where you must c
 
 ## 🎮 Game Rules
 * **Objective:** Survive for **20 seconds** to win the game!
-* **Combat:** If the boss touches you, it hits you (with a 1-second cooldown logged in the terminal).
+* **Combat:** If the boss touches you, it hits you.
 * **Victory:** Once the timer hits 0s, a massive `🏆 VICTORY 🏆` screen will display, and the boss will safely switch to its Idle state and stop attacking.
 
 ---
